@@ -1,43 +1,37 @@
-# Smart Library Management System (In-Memory) – Java Project
+# 📚 Smart Library Management System (In-Memory) — Java Project
 
-A modular, object-oriented Library Management System built using **Java**, **Maven**, and **in-memory data structures**, developed as part of the VITyarthi “Build Your Own Project” requirement.
-
-This project demonstrates clean architecture, functional modules, layered design, and UML documentation — all without using a database.
+A clean, modular, in-memory Library Management System built using **Java 17+**, **OOP principles**, and **Maven**.  
+This project was developed as part of the **VITyarthi – Build Your Own Project** requirement and satisfies all mandatory guidelines, including functional modules, non-functional specs, architecture, and documentation.
 
 ---
 
-## 🚀 Features
+## ⭐ Key Features
 
-### ✔ User Management
-- Register users  
-- View all users  
+### 👤 User Management
+- Register new users  
+- List all users  
 
-### ✔ Book Management
-- Add books  
-- Track availability  
+### 📘 Book Management
+- Add new books  
+- Track total & available copies  
 - List all books  
 
-### ✔ Loan Management
+### 🔄 Loan Management
 - Borrow a book  
 - Return a book  
-- Overdue checking  
+- Auto-update availability  
+- Detect overdue loans  
 - List all loans  
 
-### ✔ Architecture
-- CLI Layer  
-- Service Layer  
-- DAO Layer (In-Memory)  
-- Model Layer  
+### ⚙ System Architecture
+- **CLI Layer** (user interface)  
+- **Service Layer** (business logic)  
+- **DAO Layer** (in-memory storage)  
+- **Model Layer** (entities)  
+
+No database is required — the system uses **ConcurrentHashMap** + **AtomicInteger** for in-memory persistence.
 
 ---
 
-## 🧱 Tech Stack
-- **Java 17+**
-- **Maven**
-- **OOP Concepts**
-- **In-memory data handling (No DB)**
-
----
-
-## 📂 Project Structure
+## 🧭 Project Structure
 
